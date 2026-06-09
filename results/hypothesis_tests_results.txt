@@ -1,0 +1,31 @@
+
+STATISTICAL HYPOTHESIS TEST RESULTS
+
+
+TEST 1: REGION SALES ANALYSIS
+P Value: 0.09723678084979993
+
+Conclusion:
+Region impact analyzed using ANOVA test.
+
+
+--------------------------------
+
+
+TEST 2: PRODUCT SALES ANALYSIS
+P Value: 0.09342819607538896
+
+Conclusion:
+Product impact analyzed using ANOVA test.
+
+
+--------------------------------
+
+
+TEST 3: QUANTITY SALES IMPACT
+P Value: 7.470163657941178e-12
+
+Conclusion:
+Quantity has significant impact on sales.
+
+

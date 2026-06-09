@@ -1,0 +1,87 @@
+
+
+STATISTICAL BUSINESS ANALYSIS REPORT
+
+
+1. SALES PERFORMANCE
+
+Average Sales:
+123650.48
+
+Sales Variation:
+± 100161.09
+
+
+--------------------------------
+
+
+2. DISTRIBUTION ANALYSIS
+
+Sales distribution was analyzed using
+histogram and normality testing.
+
+
+--------------------------------
+
+
+3. CORRELATION INSIGHTS
+
+Quantity and Price show positive
+relationship with Total Sales.
+
+Quantity Correlation:
+0.69
+
+Price Correlation:
+0.65
+
+
+--------------------------------
+
+
+4. HYPOTHESIS TESTING
+
+Region Test P-value:
+0.09723678084979993
+
+Product Test P-value:
+0.09342819607538896
+
+Quantity Test P-value:
+7.470163657941178e-12
+
+
+--------------------------------
+
+
+5. CONFIDENCE INTERVAL
+
+Average Sales:
+123650.48
+
+Margin of Error:
+± 19874.13
+
+
+--------------------------------
+
+
+6. REGRESSION ANALYSIS
+
+R-Squared Score:
+0.88
+
+
+--------------------------------
+
+
+BUSINESS RECOMMENDATIONS:
+
+1. Focus on increasing product quantity sales.
+
+2. Monitor high-performing products.
+
+3. Use sales prediction model for planning.
+
+4. Analyze regional strategies separately.
+
